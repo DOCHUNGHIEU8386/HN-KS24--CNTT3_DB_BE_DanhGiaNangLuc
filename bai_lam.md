@@ -1,8 +1,8 @@
 # Bài làm CinemaBox – Database + Backend
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên:Đỗ Chung Hiếu
+Mã sinh viên:B24DTCN336
+Lớp:CNTT3
 
 ## Pha 1 (không dùng AI)
 
